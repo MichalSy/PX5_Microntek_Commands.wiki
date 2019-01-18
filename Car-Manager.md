@@ -13,3 +13,9 @@
 > possible values:  
 > ctl_radio_af=0  
 > ctl_radio_af=1  
+
+### ctl_radio_ta
+> enable / disable af (Traffic Announcement)  
+> possible values:  
+> ctl_radio_ta=0  
+> ctl_radio_ta=1  
